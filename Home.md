@@ -1,0 +1,24 @@
+Welcome to the ROXY wiki!
+# Website description 
+## Surf Summer Camp
+### Purpose
+### Web pages
+1. Home page
+2. About us. Why us
+3. About us. Team
+4. About us. Location
+5. About us. Reviews
+6. Contacts
+7. Book now
+8. Rentals
+9. Courses. Surfing
+10. Courses. Windsurfing
+11. Accommodation
+### Meaningful web page titles
+### Purpose and content of web pages
+### Look and feel requirements
+### XML data file requirement
+### SVG requirement
+### Video requirement
+### Audio requirement
+### Design diagram
