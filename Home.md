@@ -1,4 +1,3 @@
-Welcome to the ROXY wiki!
 # Website description 
 ## Surf Summer Camp
 ### Purpose
