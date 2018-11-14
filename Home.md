@@ -1,4 +1,4 @@
-![](/Users/darazamatina/Downloads/logo.svg)# Website description 
+# Website description 
 ## Surf Summer Camp
 ### Purpose
 ### Web pages
