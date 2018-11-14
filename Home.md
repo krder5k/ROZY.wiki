@@ -21,7 +21,7 @@
 ### Look and feel requirements
 ### XML data file requirement
 ### SVG requirement
-/Users/darazamatina/Downloads/logo.svg
+
 ### Video requirement
 ### Audio requirement
 ### Design diagram
