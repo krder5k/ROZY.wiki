@@ -16,11 +16,12 @@
 ### Meaningful web page titles
 ### Purpose and content of web pages
 1. Home page contains links to "About us", "Contacts", "Book now", "Rentals", "Courses" and "Accommodation" pages. Home page contains SVG logo, images and video. 
-2. About us 
+2. About us
 
 ### Look and feel requirements
 ### XML data file requirement
 ### SVG requirement
+/Users/darazamatina/Downloads/logo.svg
 ### Video requirement
 ### Audio requirement
 ### Design diagram
