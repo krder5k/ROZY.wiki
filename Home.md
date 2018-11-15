@@ -18,81 +18,81 @@
 #### 1. Home page 
 contains links to "About us", "Contacts", "Book now", "Rentals", "Courses" and "Accommodation" pages. Home page contains SVG logo, images and video. 
 
-<Changing lives, one wave at a time.
+_Changing lives, one wave at a time._
 
-Rozy Surf Camp’s mission is to cultivate a love and respect for the ocean by building confidence, developing character and inspiring stoke through safety, fun and learning.>
+_Rozy Surf Camp’s mission is to cultivate a love and respect for the ocean by building confidence, developing character and inspiring stoke through safety, fun and learning._
 
-<Five Reasons to Send Your Child to Rozy Surf Camp
+_Five Reasons to Send Your Child to Rozy Surf Camp_
 
-Its hard to believe that Summer is already half way over and we are getting through the busiest season of our year. We love sharing photos on our social media of our camps and what our students are up to, but sometimes we feel photos don’t always do enough justice for all that our camps can provide to your kids and family. Whether you have sent your child to one of our local or travel camps, or you are planning to before the end of summer, we wanted to highlight the top five reasons why we think it is important and beneficial to send your son or daughter to one of our programs.
+_Its hard to believe that Summer is already half way over and we are getting through the busiest season of our year. We love sharing photos on our social media of our camps and what our students are up to, but sometimes we feel photos don’t always do enough justice for all that our camps can provide to your kids and family. Whether you have sent your child to one of our local or travel camps, or you are planning to before the end of summer, we wanted to highlight the top five reasons why we think it is important and beneficial to send your son or daughter to one of our programs._
 
  
 
-1) It’s a huge Confidence builder! Whether your child is a beginner or an advanced surfer our camps are extremely beneficial for building kid’s and teenagers confidence. Our low instructor to student ratio (1-2 or 1-3) helps ensure all students get the most hands on guidance as possible and that instructors can help students of all levels meet their goals on the waves.
+_1) It’s a huge Confidence builder! Whether your child is a beginner or an advanced surfer our camps are extremely beneficial for building kid’s and teenagers confidence. Our low instructor to student ratio (1-2 or 1-3) helps ensure all students get the most hands on guidance as possible and that instructors can help students of all levels meet their goals on the waves._
  
 
-2) Time to disconnect. In today’s day in age, we believe it is important for students to spend time away from the digital world and focus on what’s happening right in front of them! At our Rozy Teen Overnight Surf Camps we limit student’s access to their phones so students can be present, make new friends and focus on and reach all their goals at camp, without social media to distract them.
+_2) Time to disconnect. In today’s day in age, we believe it is important for students to spend time away from the digital world and focus on what’s happening right in front of them! At our Rozy Teen Overnight Surf Camps we limit student’s access to their phones so students can be present, make new friends and focus on and reach all their goals at camp, without social media to distract them._
  
 
-3) It’s great exercise! Camp is the perfect way to keep your kids healthy, both mentally and physically!
+_3) It’s great exercise! Camp is the perfect way to keep your kids healthy, both mentally and physically!_
 
 
-4) Gives you a break! We all love our kids, but as we all know, distance makes the heart grow fonder. Seriously, all parents need a break over the summer and our kids need a break from us as well! Rozy camps provide the perfect get away for students and parents.
+_4) Gives you a break! We all love our kids, but as we all know, distance makes the heart grow fonder. Seriously, all parents need a break over the summer and our kids need a break from us as well! Rozy camps provide the perfect get away for students and parents._
  
 
-5) Building lifelong friendships! At Rozy Surf Camp we pride ourselves on the accepting and fun loving community and culture we have at our camps. Students get to meet others in the area (or others from out of state!) and form lifelong friendships.>
+_5) Building lifelong friendships! At Rozy Surf Camp we pride ourselves on the accepting and fun loving community and culture we have at our camps. Students get to meet others in the area (or others from out of state!) and form lifelong friendships._
 
 #### 2. About us
-#### Why us
-<We are a family owned and operated company with clear cut priorities and an ambitious mission statement. Each year we raise the bar in regard to risk management, staff training, curriculum, and pure ocean fun. We make it look easy, but there is an incredible amount of work behind the scenes. We take extreme pride in what we do, and we do it for all the right reasons. Our dedication and true desire to be the best has made us the most recommended camp of our kind. Our continued dedication to leading the pack is something we are very proud of and something you can count on.
-Our founder has been teaching people how to surf since 1995. He has developed an amazing methodology that will get you up and riding in no time. He also understands that there is so much more to surfing then standing on a board and riding a wave.  Being a surfer means being responsible to and for other surfers in the water and a dedication to taking care of our coast. That is why in all of our programs we emphasize safety, surfing etiquette, and dynamic lessons about our coastal environment.
-In our programs you will catch all the waves your body can stand while our expert coaches fill your mind with knowledge and your spirit with stoke. When you leave our program you will have an understanding of why surfers are surfers and why we have uncompromising commitments to coastal conservation.
-We don’t just claim that safety is our first priority, we make it our daily practice! We never exceed a student-to-instructor ratio of 3:1, and in some programs it is 2:1. We put in thousands of hours of instruction time each year, so we stay alert and tuned to our standardized safety policies and procedures.
-We carry a comprehensive insurance package, including general liability. All of our top notch instructors are patient and very personable, and go through our comprehensive pre-season training program to learn our standardized teaching system.
-We also give so much back to both the environment and to our community, so when you support us you support our efforts in making the world a better place. Do you want to see a team that has an undeniable passion for what they do? Our instructors are compensated at a rate that leads the industry, are highly trained and dependable assuring your time at Rozy Surf Camp will exceed your expectations! Come “sea life differently” and experience for yourself what everyone is talking about. You will have an adventure that will change your life forever!>
-Team
-<Together, our professionally trained employees offer over 150 years of surfing experience to provide the highest-level, professional surf training. We comb through hundreds of applications every year and hand select only the best to join our team. All employees must go through our comprehensive in-house certification program before they are granted the responsibility of student instruction. Our team consists of professionally trained educators with 1000+ teaching hours to all types for students of all levels.
-This is no ordinary staff. We only employ the highest quality individuals with overlapping and complementary qualifications. Together, our staff possesses deep knowledge and an impressive base of experience, including an Ocean Safety Director, an EMT, and a Wilderness First Responder. All Rozy Surf Camp instructors are American Red Cross Lifeguard, CPR, Water Safety, and First Aid Certified. Most importantly we also have a burning desire to better ourselves in every aspect of our programs. We utilize consultation and training from Ocean Safety experts outside our organization for continuing education. We value and incorporate feedback from students, staff, and parents as we continually evaluate and better our policies and instruction-methodologies.
-All our quality control policies and procedures take valuable resources to implement and carry out. At the end of every day, your utmost safety and quality experience mean everything to us. We want you to have an unforgettable adventure that will change your life forever!>
-<2019 Summer Break Dates: 
-June 10 - June 14
-June 17 - June 21
-June 24 - June 28
-July 1 - July 5  (no camp on 4th)
-July 8 - July 12
-July 15 - July 19
-July 22 - July 26
-July 29 - August 2
-August 5 - August 9
-August 12 - August 16
-August 19 - August 23
-August 26 - August 30>
-<Prices
-FULL session: WEEK pass 
-9:00am - 3:00pm (RECOMMENDED)
-Consecutive: Monday - Friday
+#### _Why us_
+_We are a family owned and operated company with clear cut priorities and an ambitious mission statement. Each year we raise the bar in regard to risk management, staff training, curriculum, and pure ocean fun. We make it look easy, but there is an incredible amount of work behind the scenes. We take extreme pride in what we do, and we do it for all the right reasons. Our dedication and true desire to be the best has made us the most recommended camp of our kind. Our continued dedication to leading the pack is something we are very proud of and something you can count on._
+_Our founder has been teaching people how to surf since 1995. He has developed an amazing methodology that will get you up and riding in no time. He also understands that there is so much more to surfing then standing on a board and riding a wave.  Being a surfer means being responsible to and for other surfers in the water and a dedication to taking care of our coast. That is why in all of our programs we emphasize safety, surfing etiquette, and dynamic lessons about our coastal environment._
+_In our programs you will catch all the waves your body can stand while our expert coaches fill your mind with knowledge and your spirit with stoke. When you leave our program you will have an understanding of why surfers are surfers and why we have uncompromising commitments to coastal conservation._
+_We don’t just claim that safety is our first priority, we make it our daily practice! We never exceed a student-to-instructor ratio of 3:1, and in some programs it is 2:1. We put in thousands of hours of instruction time each year, so we stay alert and tuned to our standardized safety policies and procedures._
+_We carry a comprehensive insurance package, including general liability. All of our top notch instructors are patient and very personable, and go through our comprehensive pre-season training program to learn our standardized teaching system._
+_We also give so much back to both the environment and to our community, so when you support us you support our efforts in making the world a better place. Do you want to see a team that has an undeniable passion for what they do? Our instructors are compensated at a rate that leads the industry, are highly trained and dependable assuring your time at Rozy Surf Camp will exceed your expectations! Come “sea life differently” and experience for yourself what everyone is talking about. You will have an adventure that will change your life forever!>_
+_Team_
+_Together, our professionally trained employees offer over 150 years of surfing experience to provide the highest-level, professional surf training. We comb through hundreds of applications every year and hand select only the best to join our team. All employees must go through our comprehensive in-house certification program before they are granted the responsibility of student instruction. Our team consists of professionally trained educators with 1000+ teaching hours to all types for students of all levels._
+_This is no ordinary staff. We only employ the highest quality individuals with overlapping and complementary qualifications. Together, our staff possesses deep knowledge and an impressive base of experience, including an Ocean Safety Director, an EMT, and a Wilderness First Responder. All Rozy Surf Camp instructors are American Red Cross Lifeguard, CPR, Water Safety, and First Aid Certified. Most importantly we also have a burning desire to better ourselves in every aspect of our programs. We utilize consultation and training from Ocean Safety experts outside our organization for continuing education. We value and incorporate feedback from students, staff, and parents as we continually evaluate and better our policies and instruction-methodologies._
+_All our quality control policies and procedures take valuable resources to implement and carry out. At the end of every day, your utmost safety and quality experience mean everything to us. We want you to have an unforgettable adventure that will change your life forever!_
+_2019 Summer Break Dates: _
+_June 10 - June 14_
+_June 17 - June 21_
+_June 24 - June 28_
+_July 1 - July 5  (no camp on 4th)_
+_July 8 - July 12_
+_July 15 - July 19_
+_July 22 - July 26_
+_July 29 - August 2_
+_August 5 - August 9_
+_August 12 - August 16_
+_August 19 - August 23_
+_August 26 - August 30>_
+_Prices_
+_FULL session: WEEK pass _
+_9:00am - 3:00pm (RECOMMENDED)_
+_Consecutive: Monday - Friday_
 
-Per Week = $539
-Consecutive weeks may not be broken in half. One full week may only be used by one student.
+_Per Week = 39_
+_Consecutive weeks may not be broken in half. One full week may only be used by one student._
 
-1/2 session: WEEK pass
-(9:00am - 12:00PM) or (12:00pm - 3:00pm) Consecutive: Monday - Friday
+_1/2 session: WEEK pass_
+_(9:00am - 12:00PM) or (12:00pm - 3:00pm) Consecutive: Monday - Friday_
 
-Per Week = $339
-FULL session: DAY pass 
-9:00am - 3:00pm (RECOMMENDED)
-Use Any Day
+_Per Week = 39_
+_FULL session: DAY pass _
+_9:00am - 3:00pm (RECOMMENDED)_
+_Use Any Day_
 
-1 Day = $139
-1/2 session: DAY pass 
-(9:00am - 12:00PM) or (12:00pm - 3:00pm) Consecutive: Monday - Friday
+_1 Day = 39_
+_1/2 session: DAY pass _
+_(9:00am - 12:00PM) or (12:00pm - 3:00pm) Consecutive: Monday - Friday_
 
-Per Day = $89
-Equipment rentals costs are included.>
+_Per Day = 9_
+_Equipment rentals costs are included._
 #### Location 
-<>
+
 #### Reviews
-<>
+
 ### Look and feel requirements
 ### XML data file requirement
 ### SVG requirement
