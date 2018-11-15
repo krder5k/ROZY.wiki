@@ -24,7 +24,7 @@
 ### SVG requirement
 The SVG logo file is located in the Code folder
 
-### -Video requirement
+### Video requirement
 Home page: https://www.youtube.com/watch?v=rj7xMBxd5iY
 Courses.Surfing: https://www.youtube.com/watch?v=7yVP8AQuOlg&pbjreload=10
 Courses.Windsurfing: https://www.youtube.com/watch?v=8bYtDBZkrpM
