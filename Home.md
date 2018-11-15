@@ -109,7 +109,9 @@ _Soft Surfboard Rentals_
 _These boards are great for the novice. They have rubber fins to help ensure your safety in the water. These boards will take a beating and provide the new surfer a user friendly soft board that will work with them as they progress._
 
 _Half Day: 15_
+
 _Daily: 20_
+
 _Weekly: 175_
 
 _Soft Top Premium Surfboard Rentals_
@@ -117,7 +119,9 @@ _Soft Top Premium Surfboard Rentals_
 _We have the largest and most extensive assortment of Surf Tech® Soft Tops on the east coast. These epoxy constructed soft top covered boards are fun, safer, and come equipped with ProTech rubber edged safety fins and a leash. They range in size from 7’6” to 10′ and we’ll gladly help you choose the right size board given the days surf conditions and your skill level._
 
 _Half Day: 25_
+
 _Daily: 40_
+
 _Weekly: 100 _
 
 ### Look and feel requirements
