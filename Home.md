@@ -45,15 +45,23 @@ _5) Building lifelong friendships! At Rozy Surf Camp we pride ourselves on the a
 #### 2. About us
 #### _Why us_
 _We are a family owned and operated company with clear cut priorities and an ambitious mission statement. Each year we raise the bar in regard to risk management, staff training, curriculum, and pure ocean fun. We make it look easy, but there is an incredible amount of work behind the scenes. We take extreme pride in what we do, and we do it for all the right reasons. Our dedication and true desire to be the best has made us the most recommended camp of our kind. Our continued dedication to leading the pack is something we are very proud of and something you can count on._
+
 _Our founder has been teaching people how to surf since 1995. He has developed an amazing methodology that will get you up and riding in no time. He also understands that there is so much more to surfing then standing on a board and riding a wave.  Being a surfer means being responsible to and for other surfers in the water and a dedication to taking care of our coast. That is why in all of our programs we emphasize safety, surfing etiquette, and dynamic lessons about our coastal environment._
 _In our programs you will catch all the waves your body can stand while our expert coaches fill your mind with knowledge and your spirit with stoke. When you leave our program you will have an understanding of why surfers are surfers and why we have uncompromising commitments to coastal conservation._
 _We don’t just claim that safety is our first priority, we make it our daily practice! We never exceed a student-to-instructor ratio of 3:1, and in some programs it is 2:1. We put in thousands of hours of instruction time each year, so we stay alert and tuned to our standardized safety policies and procedures._
+
 _We carry a comprehensive insurance package, including general liability. All of our top notch instructors are patient and very personable, and go through our comprehensive pre-season training program to learn our standardized teaching system._
+
 _We also give so much back to both the environment and to our community, so when you support us you support our efforts in making the world a better place. Do you want to see a team that has an undeniable passion for what they do? Our instructors are compensated at a rate that leads the industry, are highly trained and dependable assuring your time at Rozy Surf Camp will exceed your expectations! Come “sea life differently” and experience for yourself what everyone is talking about. You will have an adventure that will change your life forever!>_
-_Team_
+
+#### _Team_
+
 _Together, our professionally trained employees offer over 150 years of surfing experience to provide the highest-level, professional surf training. We comb through hundreds of applications every year and hand select only the best to join our team. All employees must go through our comprehensive in-house certification program before they are granted the responsibility of student instruction. Our team consists of professionally trained educators with 1000+ teaching hours to all types for students of all levels._
+
 _This is no ordinary staff. We only employ the highest quality individuals with overlapping and complementary qualifications. Together, our staff possesses deep knowledge and an impressive base of experience, including an Ocean Safety Director, an EMT, and a Wilderness First Responder. All Rozy Surf Camp instructors are American Red Cross Lifeguard, CPR, Water Safety, and First Aid Certified. Most importantly we also have a burning desire to better ourselves in every aspect of our programs. We utilize consultation and training from Ocean Safety experts outside our organization for continuing education. We value and incorporate feedback from students, staff, and parents as we continually evaluate and better our policies and instruction-methodologies._
+
 _All our quality control policies and procedures take valuable resources to implement and carry out. At the end of every day, your utmost safety and quality experience mean everything to us. We want you to have an unforgettable adventure that will change your life forever!_
+
 _2019 Summer Break Dates: _
 _June 10 - June 14_
 _June 17 - June 21_
@@ -67,7 +75,9 @@ _August 5 - August 9_
 _August 12 - August 16_
 _August 19 - August 23_
 _August 26 - August 30>_
-_Prices_
+
+#### _Prices_
+
 _FULL session: WEEK pass _
 _9:00am - 3:00pm (RECOMMENDED)_
 _Consecutive: Monday - Friday_
@@ -93,6 +103,17 @@ _Equipment rentals costs are included._
 
 #### Reviews
 
+#### Rentals
+_Soft Surfboard Rentals_
+_These boards are great for the novice. They have rubber fins to help ensure your safety in the water. These boards will take a beating and provide the new surfer a user friendly soft board that will work with them as they progress._
+_Half Day: 5_
+_Daily: 0_
+_Weekly: 00_
+_Soft Top Premium Surfboard Rentals_
+_We have the largest and most extensive assortment of Surf Tech® Soft Tops on the east coast. These epoxy constructed soft top covered boards are fun, safer, and come equipped with ProTech rubber edged safety fins and a leash. They range in size from 7’6” to 10′ and we’ll gladly help you choose the right size board given the days surf conditions and your skill level._
+_Half Day: 5_
+_Daily: 0_
+_Weekly: 75 _
 ### Look and feel requirements
 ### XML data file requirement
 ### SVG requirement
