@@ -131,7 +131,7 @@ _To provide comfort to both campers and parents, we offer campers the option of 
 
 _With a 3:1 camper to instructor ratio, the personalized coaching each participant receives during this camp is unmatched. More advanced surfers will learn new maneuvers and break out of their comfort zones while less experienced surfers will progress to paddling into their own waves and learning about wave dynamics._
 
-#### Acommodation
+#### Accommodation
  _The hotel we call home is located in amazing Playa Grande, one of the most beautiful beaches in Costa Rica. Situated along the northern coast, a world-renowned surfing destination. It offers easy and fast access to many of the areas best surfing beaches. This amazing location allow us to enjoy the surf on some of the most protected, untouched, and undeveloped beaches in Costa Rica._
 #### Reviews
 
