@@ -47,12 +47,12 @@ Contains:
 * Text block, that is provided in the Code folder.
 * Image, that is provided in the Code folder.
 #### Book now
-
+Allows the user to book online our services.
 Contains:
-* 
+* Blocks to input User's name, surname, course type, type of accommodation, surf/windsurf level, starting and ending of the learning period, age, e-mail and mobile phone number.
 * Image, that is provided in the Code folder.
 #### Contacts
-Allows the user allow the user to contact with the company easily. Provides the information about an email address, phone number and working hours.
+Allows the user to contact with the company easily. Provides the information about an email address, phone number and working hours.
 Contains:
 * Text block, that is provided in the Code folder.
 * Image, that is provided in the Code folder.
