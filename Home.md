@@ -128,7 +128,7 @@ _With a 3:1 camper to instructor ratio, the personalized coaching each participa
 #### Accommodation
  _The hotel we call home is located in amazing Playa Grande, one of the most beautiful beaches in Costa Rica. Situated along the northern coast, a world-renowned surfing destination. It offers easy and fast access to many of the areas best surfing beaches. This amazing location allow us to enjoy the surf on some of the most protected, untouched, and undeveloped beaches in Costa Rica._
 #### Reviews
-_1. The camp opened my eyes to a new way of living. From waking up at dawn to catch the glassiest waves, to putting on zinc not only to protect our faces but to establish ourselves as warriors of the waves, with tribal markings on our cheeks. We became determined and passionate towards protecting the ocean by doing beach clean ups and visiting sea turtle hospitals. _
+_1. The camp opened my eyes to a new way of living. From waking up at dawn to catch the glassiest waves, to putting on zinc not only to protect our faces but to establish ourselves as warriors of the waves, with tribal markings on our cheeks. We became determined and passionate towards protecting the ocean by doing beach clean ups and visiting sea turtle hospitals._
  
 _2. I found people had come from all over the country: Florida, Massachusetts, Illinois, even Washington State. It was a great mixture of people, and already I had completely forgotten about all of the problems I had earlier that morning_
 
@@ -136,7 +136,7 @@ _The camp is great for anyone, from those who have never touched a board before,
 
 _That was the most awesome week of my life!_
 
-_3. “Rozy surf camp rocks! I never knew how surfing could change my life. I wish that I could explain in words what it means to me but I don’t think I will ever be able to. The staff at Rozy Surf Camp understands exactly how I feel. If you ever wanted to learn or are learning this is the place for you. _
+_3. “Rozy surf camp rocks! I never knew how surfing could change my life. I wish that I could explain in words what it means to me but I don’t think I will ever be able to. The staff at Rozy Surf Camp understands exactly how I feel. If you ever wanted to learn or are learning this is the place for you._
 
 #### Rentals
 _Soft Surfboard Rentals_
