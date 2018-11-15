@@ -25,7 +25,7 @@
 The SVG logo file is located in the Code folder
 
 ### -Video requirement
-Home page:
+Home page: https://www.youtube.com/watch?v=7yVP8AQuOlg&pbjreload=10
 Courses.Surfing:
 Courses.Windsurfing:
 ### Design diagram
