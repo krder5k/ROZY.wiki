@@ -22,27 +22,27 @@ Contains:
 * Image, that is provided in the Code folder.
 * Video, that is provided further (Video requirements).
 #### About us.Why us
-
+Represents the information about the company history and basic values.
 Contains:
 * Text block, that is provided in the Code folder.
 * Image, that is provided in the Code folder.
 #### About us.Team
-
+Represents the information about our employees, stuffs and their qualification. 
 Contains:
 * Text block, that is provided in the Code folder.
 * Image, that is provided in the Code folder.
 #### About us.Location 
-
+Represents the information about the camp location
 Contains:
 * Text block, that is provided in the Code folder.
 * Image, that is provided in the Code folder.
 #### Accommodation
-
+Living conditions information
 Contains:
 * Text block, that is provided in the Code folder.
 * Image, that is provided in the Code folder.
 #### About us.Reviews
-
+ Feedbacks from our guests
 Contains:
 * Text block, that is provided in the Code folder.
 * Image, that is provided in the Code folder.
@@ -57,19 +57,19 @@ Contains:
 * Text block, that is provided in the Code folder.
 * Image, that is provided in the Code folder.
 #### Courses.Surfing
-
+information about surfing courses, studying levels and leaning conditions
 Contains:
 * Text block, that is provided in the Code folder.
 * Image, that is provided in the Code folder.
 * Video, that is provided further (Video requirements).
 #### Courses.Windsurfing
-
+information about surfing courses, studying levels and leaning conditions
 Contains:
 * Text block, that is provided in the Code folder.
 * Image, that is provided in the Code folder.
 * Video, that is provided further (Video requirements).
 #### Rentals
-
+information about rental services and prices
 Contains:
 * Text block, that is provided in the Code folder.
 * Image, that is provided in the Code folder.
