@@ -14,7 +14,7 @@
 10. Courses. Windsurfing
 11. Accommodation
 ### Meaningful web page titles
-### -Purpose and content of web pages
+### Purpose and content of web pages
 #### Home page 
 provides basic information about the company and its services. Represents the schedule information and prices.
 Contains:
@@ -52,7 +52,7 @@ Contains:
 * 
 * Image, that is provided in the Code folder.
 #### Contacts
-
+Allows the user allow the user to contact with the company easily. Provides the information about an email address, phone number and working hours.
 Contains:
 * Text block, that is provided in the Code folder.
 * Image, that is provided in the Code folder.
