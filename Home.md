@@ -15,7 +15,7 @@
 11. Accommodation
 ### Meaningful web page titles
 ### -Purpose and content of web pages
-1. Home page contains links to "About us", "Contacts", "Book now", "Rentals", "Courses" and "Accommodation" pages. Home page contains SVG logo, images and video. 
+#### 1. Home page contains links to "About us", "Contacts", "Book now", "Rentals", "Courses" and "Accommodation" pages. Home page contains SVG logo, images and video. 
 
 <Changing lives, one wave at a time.
 
