@@ -62,23 +62,35 @@ _This is no ordinary staff. We only employ the highest quality individuals with 
 
 _All our quality control policies and procedures take valuable resources to implement and carry out. At the end of every day, your utmost safety and quality experience mean everything to us. We want you to have an unforgettable adventure that will change your life forever!_
 
-_2019 Summer Break Dates: _
+_2019 Summer Break Dates:_
+
 _June 10 - June 14_
+
 _June 17 - June 21_
+
 _June 24 - June 28_
+
 _July 1 - July 5  (no camp on 4th)_
+
 _July 8 - July 12_
+
 _July 15 - July 19_
+
 _July 22 - July 26_
+
 _July 29 - August 2_
+
 _August 5 - August 9_
+
 _August 12 - August 16_
+
 _August 19 - August 23_
+
 _August 26 - August 30>_
 
 #### _Prices_
 
-_FULL session: WEEK pass _
+_FULL session: WEEK pass_
 
 _9:00am - 3:00pm (RECOMMENDED)_
 
@@ -95,7 +107,7 @@ Friday_
 
 _Per Week = 39_
 
-_FULL session: DAY pass _
+_FULL session: DAY pass_
 
 _9:00am - 3:00pm (RECOMMENDED)_
 
@@ -103,7 +115,7 @@ _Use Any Day_
 
 _1 Day = 39_
 
-_1/2 session: DAY pass _
+_1/2 session: DAY pass_
 
 _(9:00am - 12:00PM) or (12:00pm - 3:00pm) Consecutive: Monday - Friday_
 
