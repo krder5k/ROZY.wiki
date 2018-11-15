@@ -52,7 +52,7 @@ _We don’t just claim that safety is our first priority, we make it our daily p
 
 _We carry a comprehensive insurance package, including general liability. All of our top notch instructors are patient and very personable, and go through our comprehensive pre-season training program to learn our standardized teaching system._
 
-_We also give so much back to both the environment and to our community, so when you support us you support our efforts in making the world a better place. Do you want to see a team that has an undeniable passion for what they do? Our instructors are compensated at a rate that leads the industry, are highly trained and dependable assuring your time at Rozy Surf Camp will exceed your expectations! Come “sea life differently” and experience for yourself what everyone is talking about. You will have an adventure that will change your life forever!>_
+_We also give so much back to both the environment and to our community, so when you support us you support our efforts in making the world a better place. Do you want to see a team that has an undeniable passion for what they do? Our instructors are compensated at a rate that leads the industry, are highly trained and dependable assuring your time at Rozy Surf Camp will exceed your expectations! Come “sea life differently” and experience for yourself what everyone is talking about. You will have an adventure that will change your life forever!_
 
 #### _Team_
 
@@ -86,7 +86,7 @@ _August 12 - August 16_
 
 _August 19 - August 23_
 
-_August 26 - August 30>_
+_August 26 - August 30_
 
 #### _Prices_
 
