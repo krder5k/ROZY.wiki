@@ -16,17 +16,63 @@
 ### Meaningful web page titles
 ### -Purpose and content of web pages
 #### Home page 
-contains links to "About us", "Contacts", "Book now", "Rentals", "Courses" and "Accommodation" pages. Home page contains SVG logo, images and video. 
+provides basic information about the company and its services. Represents the schedule information and prices.
+Contains:
+* Text block, that is provided in the Code folder.
+* Image, that is provided in the Code folder.
+* Video, that is provided further (Video requirements).
 #### About us.Why us
+
+Contains:
+* Text block, that is provided in the Code folder.
+* Image, that is provided in the Code folder.
 #### About us.Team
+
+Contains:
+* Text block, that is provided in the Code folder.
+* Image, that is provided in the Code folder.
 #### About us.Location 
+
+Contains:
+* Text block, that is provided in the Code folder.
+* Image, that is provided in the Code folder.
 #### Accommodation
+
+Contains:
+* Text block, that is provided in the Code folder.
+* Image, that is provided in the Code folder.
 #### About us.Reviews
+
+Contains:
+* Text block, that is provided in the Code folder.
+* Image, that is provided in the Code folder.
 #### Book now
+
+Contains:
+* 
+* Image, that is provided in the Code folder.
 #### Contacts
+
+Contains:
+* Text block, that is provided in the Code folder.
+* Image, that is provided in the Code folder.
 #### Courses.Surfing
+
+Contains:
+* Text block, that is provided in the Code folder.
+* Image, that is provided in the Code folder.
+* Video, that is provided further (Video requirements).
 #### Courses.Windsurfing
+
+Contains:
+* Text block, that is provided in the Code folder.
+* Image, that is provided in the Code folder.
+* Video, that is provided further (Video requirements).
 #### Rentals
+
+Contains:
+* Text block, that is provided in the Code folder.
+* Image, that is provided in the Code folder.
 ### Look and feel requirements
 ### XML data file requirement
 ### SVG requirement
