@@ -79,25 +79,36 @@ _August 26 - August 30>_
 #### _Prices_
 
 _FULL session: WEEK pass _
+
 _9:00am - 3:00pm (RECOMMENDED)_
+
 _Consecutive: Monday - Friday_
 
 _Per Week = 39_
+
 _Consecutive weeks may not be broken in half. One full week may only be used by one student._
 
 _1/2 session: WEEK pass_
-_(9:00am - 12:00PM) or (12:00pm - 3:00pm) Consecutive: Monday - Friday_
+
+_(9:00am - 12:00PM) or (12:00pm - 3:00pm) Consecutive: Monday - 
+Friday_
 
 _Per Week = 39_
+
 _FULL session: DAY pass _
+
 _9:00am - 3:00pm (RECOMMENDED)_
+
 _Use Any Day_
 
 _1 Day = 39_
+
 _1/2 session: DAY pass _
+
 _(9:00am - 12:00PM) or (12:00pm - 3:00pm) Consecutive: Monday - Friday_
 
 _Per Day = 9_
+
 _Equipment rentals costs are included._
 #### Location 
 
@@ -122,7 +133,7 @@ _Half Day: 25_
 
 _Daily: 40_
 
-_Weekly: 100 _
+_Weekly: 100_
 
 ### Look and feel requirements
 ### XML data file requirement
