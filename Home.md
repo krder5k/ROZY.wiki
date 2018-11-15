@@ -42,26 +42,6 @@ _4) Gives you a break! We all love our kids, but as we all know, distance makes 
 
 _5) Building lifelong friendships! At Rozy Surf Camp we pride ourselves on the accepting and fun loving community and culture we have at our camps. Students get to meet others in the area (or others from out of state!) and form lifelong friendships._
 
-#### 2. About us
-#### _Why us_
-_We are a family owned and operated company with clear cut priorities and an ambitious mission statement. Each year we raise the bar in regard to risk management, staff training, curriculum, and pure ocean fun. We make it look easy, but there is an incredible amount of work behind the scenes. We take extreme pride in what we do, and we do it for all the right reasons. Our dedication and true desire to be the best has made us the most recommended camp of our kind. Our continued dedication to leading the pack is something we are very proud of and something you can count on._
-
-_Our founder has been teaching people how to surf since 1995. He has developed an amazing methodology that will get you up and riding in no time. He also understands that there is so much more to surfing then standing on a board and riding a wave.  Being a surfer means being responsible to and for other surfers in the water and a dedication to taking care of our coast. That is why in all of our programs we emphasize safety, surfing etiquette, and dynamic lessons about our coastal environment._
-_In our programs you will catch all the waves your body can stand while our expert coaches fill your mind with knowledge and your spirit with stoke. When you leave our program you will have an understanding of why surfers are surfers and why we have uncompromising commitments to coastal conservation._
-_We don’t just claim that safety is our first priority, we make it our daily practice! We never exceed a student-to-instructor ratio of 3:1, and in some programs it is 2:1. We put in thousands of hours of instruction time each year, so we stay alert and tuned to our standardized safety policies and procedures._
-
-_We carry a comprehensive insurance package, including general liability. All of our top notch instructors are patient and very personable, and go through our comprehensive pre-season training program to learn our standardized teaching system._
-
-_We also give so much back to both the environment and to our community, so when you support us you support our efforts in making the world a better place. Do you want to see a team that has an undeniable passion for what they do? Our instructors are compensated at a rate that leads the industry, are highly trained and dependable assuring your time at Rozy Surf Camp will exceed your expectations! Come “sea life differently” and experience for yourself what everyone is talking about. You will have an adventure that will change your life forever!_
-
-#### _Team_
-
-_Together, our professionally trained employees offer over 150 years of surfing experience to provide the highest-level, professional surf training. We comb through hundreds of applications every year and hand select only the best to join our team. All employees must go through our comprehensive in-house certification program before they are granted the responsibility of student instruction. Our team consists of professionally trained educators with 1000+ teaching hours to all types for students of all levels._
-
-_This is no ordinary staff. We only employ the highest quality individuals with overlapping and complementary qualifications. Together, our staff possesses deep knowledge and an impressive base of experience, including an Ocean Safety Director, an EMT, and a Wilderness First Responder. All Rozy Surf Camp instructors are American Red Cross Lifeguard, CPR, Water Safety, and First Aid Certified. Most importantly we also have a burning desire to better ourselves in every aspect of our programs. We utilize consultation and training from Ocean Safety experts outside our organization for continuing education. We value and incorporate feedback from students, staff, and parents as we continually evaluate and better our policies and instruction-methodologies._
-
-_All our quality control policies and procedures take valuable resources to implement and carry out. At the end of every day, your utmost safety and quality experience mean everything to us. We want you to have an unforgettable adventure that will change your life forever!_
-
 _2019 Summer Break Dates:_
 
 _June 10 - June 14_
@@ -88,7 +68,7 @@ _August 19 - August 23_
 
 _August 26 - August 30_
 
-#### _Prices_
+_Prices_
 
 _FULL session: WEEK pass_
 
@@ -122,6 +102,28 @@ _(9:00am - 12:00PM) or (12:00pm - 3:00pm) Consecutive: Monday - Friday_
 _Per Day = 9_
 
 _Equipment rentals costs are included._
+
+#### 2. About us
+#### _Why us_
+_We are a family owned and operated company with clear cut priorities and an ambitious mission statement. Each year we raise the bar in regard to risk management, staff training, curriculum, and pure ocean fun. We make it look easy, but there is an incredible amount of work behind the scenes. We take extreme pride in what we do, and we do it for all the right reasons. Our dedication and true desire to be the best has made us the most recommended camp of our kind. Our continued dedication to leading the pack is something we are very proud of and something you can count on._
+
+_Our founder has been teaching people how to surf since 1995. He has developed an amazing methodology that will get you up and riding in no time. He also understands that there is so much more to surfing then standing on a board and riding a wave.  Being a surfer means being responsible to and for other surfers in the water and a dedication to taking care of our coast. That is why in all of our programs we emphasize safety, surfing etiquette, and dynamic lessons about our coastal environment._
+_In our programs you will catch all the waves your body can stand while our expert coaches fill your mind with knowledge and your spirit with stoke. When you leave our program you will have an understanding of why surfers are surfers and why we have uncompromising commitments to coastal conservation._
+_We don’t just claim that safety is our first priority, we make it our daily practice! We never exceed a student-to-instructor ratio of 3:1, and in some programs it is 2:1. We put in thousands of hours of instruction time each year, so we stay alert and tuned to our standardized safety policies and procedures._
+
+_We carry a comprehensive insurance package, including general liability. All of our top notch instructors are patient and very personable, and go through our comprehensive pre-season training program to learn our standardized teaching system._
+
+_We also give so much back to both the environment and to our community, so when you support us you support our efforts in making the world a better place. Do you want to see a team that has an undeniable passion for what they do? Our instructors are compensated at a rate that leads the industry, are highly trained and dependable assuring your time at Rozy Surf Camp will exceed your expectations! Come “sea life differently” and experience for yourself what everyone is talking about. You will have an adventure that will change your life forever!_
+
+#### _Team_
+
+_Together, our professionally trained employees offer over 150 years of surfing experience to provide the highest-level, professional surf training. We comb through hundreds of applications every year and hand select only the best to join our team. All employees must go through our comprehensive in-house certification program before they are granted the responsibility of student instruction. Our team consists of professionally trained educators with 1000+ teaching hours to all types for students of all levels._
+
+_This is no ordinary staff. We only employ the highest quality individuals with overlapping and complementary qualifications. Together, our staff possesses deep knowledge and an impressive base of experience, including an Ocean Safety Director, an EMT, and a Wilderness First Responder. All Rozy Surf Camp instructors are American Red Cross Lifeguard, CPR, Water Safety, and First Aid Certified. Most importantly we also have a burning desire to better ourselves in every aspect of our programs. We utilize consultation and training from Ocean Safety experts outside our organization for continuing education. We value and incorporate feedback from students, staff, and parents as we continually evaluate and better our policies and instruction-methodologies._
+
+_All our quality control policies and procedures take valuable resources to implement and carry out. At the end of every day, your utmost safety and quality experience mean everything to us. We want you to have an unforgettable adventure that will change your life forever!_
+
+
 #### Location 
 _Come join our Teen Costa Rica Surf Camp for the best surf experience of a lifetime! This adventure is for beginner to advanced surfers who want to learn how to surf or improve their skills while being immersed in the culture of Costa Rica. Surf two sessions daily at several of Costa Rica’s best breaks while exploring in “Pura Vida” style!_
 
