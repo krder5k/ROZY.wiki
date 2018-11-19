@@ -41,68 +41,81 @@ Since the distance on the Web is not important, the Company, using an Internet s
 
 With the help of the Internet site you can not only answer questions that were asked by users of your services, but even form the basis of the most frequent. Thus, it is possible to avoid multiple explanations.
 
-Content:
+# Webpages Content:
 
-Text: It is added on the webpage as text blocks or within images. Our Web content added as text includes internal links that help readers gain access to more information. Txt-format
-Multimedia: It refers to any content which is not a text. Multimedia includes: •	Images: Images are considered to play an important role of Rozy camp Web-site as they are a part of main attributes forming the first visitors’ impression of the page. (It is recommended to optimize the images so that the users can download them quickly) SVG and jpg -formats •	Video: It is the most popular multimedia content; however, when adding video files, the publishers should make sure that they efficiently on various browsers.
-Home page
+* Text: It is added on the webpage as text blocks or within images. Our Web content added as text includes internal links that help readers gain access to more information. Txt-format
+* Multimedia: It refers to any content which is not a text. 
+Multimedia includes: 
+* Images: Images are considered to play an important role of Rozy camp Web-site as they are a part of main attributes forming the first visitors’ impression of the page. (It is recommended to optimize the images so that the users can download them quickly) SVG and jpg -formats 
+* Video: It is the most popular multimedia content; however, when adding video files, the publishers should make sure that they efficiently on various browsers.
+
+1. Home page
 provides basic information about the company and its services. Represents the schedule information and prices. Contains:
+* Text block, that is provided in the Code folder.
+* Image, that is provided in the Code folder.
+* Video, that is provided further (Video requirements).
 
-Text block, that is provided in the Code folder.
-Image, that is provided in the Code folder.
-Video, that is provided further (Video requirements).
-About us.Why us
-Represents the information about the company history and basic values. Contains:
+2. About us.Why us
+Represents the information about the company history and basic values. 
+Contains:
+* Text block, that is provided in the Code folder.
+* Image, that is provided in the Code folder.
 
-Text block, that is provided in the Code folder.
-Image, that is provided in the Code folder.
-About us.Team
-Represents the information about our employees, stuffs and their qualification. Contains:
+3. About us.Team
+Represents the information about our employees, stuffs and their qualification. 
+Contains:
+* Text block, that is provided in the Code folder.
+* Image, that is provided in the Code folder.
 
-Text block, that is provided in the Code folder.
-Image, that is provided in the Code folder.
-About us.Location
-Represents the information about the camp location Contains:
+4. About us.Location
+Represents the information about the camp location 
+Contains:
+* Text block, that is provided in the Code folder.
+* Image, that is provided in the Code folder.
 
-Text block, that is provided in the Code folder.
-Image, that is provided in the Code folder.
-Accommodation
-Living conditions information Contains:
+5. Accommodation
+Living conditions information 
+Contains:
+* Text block, that is provided in the Code folder.
+* Image, that is provided in the Code folder.
 
-Text block, that is provided in the Code folder.
-Image, that is provided in the Code folder.
-About us.Reviews
- Feedbacks from our guests Contains:
+6. About us.Reviews
+ Feedbacks from our guests
+Contains:
+* Text block, that is provided in the Code folder.
+* Image, that is provided in the Code folder.
 
-Text block, that is provided in the Code folder.
-Image, that is provided in the Code folder.
-Book now
-Allows the user to book online our services. Contains:
+7. Book now
+Allows the user to book online our services. 
+Contains:
+* Blocks to input User's name, surname, course type, type of accommodation, surf/windsurf level, starting and ending of the learning period, age, e-mail and mobile phone number.
+* Image, that is provided in the Code folder.
 
-Blocks to input User's name, surname, course type, type of accommodation, surf/windsurf level, starting and ending of the learning period, age, e-mail and mobile phone number.
-Image, that is provided in the Code folder.
-Contacts
-Allows the user to contact with the company easily. Provides the information about an email address, phone number and working hours. Contains:
+8. Contacts
+Allows the user to contact with the company easily. Provides the information about an email address, phone number and working hours. 
+Contains:
+* Text block, that is provided in the Code folder.
+* Image, that is provided in the Code folder.
 
-Text block, that is provided in the Code folder.
-Image, that is provided in the Code folder.
-Courses.Surfing
-information about surfing courses, studying levels and leaning conditions Contains:
+9. Courses.Surfing
+information about surfing courses, studying levels and leaning conditions 
+Contains:
+* Text block, that is provided in the Code folder.
+* Image, that is provided in the Code folder.
+* Video, that is provided further (Video requirements).
 
-Text block, that is provided in the Code folder.
-Image, that is provided in the Code folder.
-Video, that is provided further (Video requirements).
-Courses.Windsurfing
-information about surfing courses, studying levels and leaning conditions Contains:
+10. Courses.Windsurfing
+information about surfing courses, studying levels and leaning conditions 
+Contains:
+* Text block, that is provided in the Code folder.
+* Image, that is provided in the Code folder.
+* Video, that is provided further (Video requirements).
 
-Text block, that is provided in the Code folder.
-Image, that is provided in the Code folder.
-Video, that is provided further (Video requirements).
-Rentals
-information about rental services and prices Contains:
-
-Text block, that is provided in the Code folder.
-Image, that is provided in the Code folder.
+11. Rentals
+information about rental services and prices 
+Contains:
+* Text block, that is provided in the Code folder.
+* Image, that is provided in the Code folder.
 # Look and feel requirements
 The web-site must be:
 
