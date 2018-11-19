@@ -50,54 +50,63 @@ Multimedia includes:
 * Video: It is the most popular multimedia content; however, when adding video files, the publishers should make sure that they efficiently on various browsers.
 
 1. Home page
+
 provides basic information about the company and its services. Represents the schedule information and prices. Contains:
 * Text block, that is provided in the Code folder.
 * Image, that is provided in the Code folder.
 * Video, that is provided further (Video requirements).
 
 2. About us.Why us
+
 Represents the information about the company history and basic values. 
 Contains:
 * Text block, that is provided in the Code folder.
 * Image, that is provided in the Code folder.
 
 3. About us.Team
+
 Represents the information about our employees, stuffs and their qualification. 
 Contains:
 * Text block, that is provided in the Code folder.
 * Image, that is provided in the Code folder.
 
 4. About us.Location
+
 Represents the information about the camp location 
 Contains:
 * Text block, that is provided in the Code folder.
 * Image, that is provided in the Code folder.
 
 5. Accommodation
+
 Living conditions information 
 Contains:
 * Text block, that is provided in the Code folder.
 * Image, that is provided in the Code folder.
 
 6. About us.Reviews
- Feedbacks from our guests
+ 
+Feedbacks from our guests
 Contains:
 * Text block, that is provided in the Code folder.
 * Image, that is provided in the Code folder.
 
 7. Book now
+
 Allows the user to book online our services. 
 Contains:
 * Blocks to input User's name, surname, course type, type of accommodation, surf/windsurf level, starting and ending of the learning period, age, e-mail and mobile phone number.
 * Image, that is provided in the Code folder.
 
 8. Contacts
+
 Allows the user to contact with the company easily. Provides the information about an email address, phone number and working hours. 
 Contains:
 * Text block, that is provided in the Code folder.
 * Image, that is provided in the Code folder.
 
 9. Courses.Surfing
+
 information about surfing courses, studying levels and leaning conditions 
 Contains:
 * Text block, that is provided in the Code folder.
@@ -105,6 +114,7 @@ Contains:
 * Video, that is provided further (Video requirements).
 
 10. Courses.Windsurfing
+
 information about surfing courses, studying levels and leaning conditions 
 Contains:
 * Text block, that is provided in the Code folder.
@@ -112,6 +122,7 @@ Contains:
 * Video, that is provided further (Video requirements).
 
 11. Rentals
+
 information about rental services and prices 
 Contains:
 * Text block, that is provided in the Code folder.
@@ -119,15 +130,15 @@ Contains:
 # Look and feel requirements
 The web-site must be:
 
-approachable, so that people do not hesitate to use its services
+* approachable, so that people do not hesitate to use its services
 
-authoritative, so that users feel they can rely on it and trust it
+* authoritative, so that users feel they can rely on it and trust it
 
-attractive to children and to teenagers and at the same time it should also be accepted by parents
+* attractive to children and to teenagers and at the same time it should also be accepted by parents
 
-exciting
+* exciting
 
-Cool
+* Cool
 
 # XML data file requirement
 All links in the text should be highlighted.
@@ -155,4 +166,5 @@ Home page: https://www.youtube.com/watch?v=rj7xMBxd5iY Courses.Surfing: https://
 The Design diagram and TDB diagram are located in the Code folder
 # design details: 
 color palette: #A3586D #5C4A7 #F3B05A #F4F4F4
+
 Fonts: Page content-Spectral Medium; Titles-Spectral Semibold; Main menu: Spectral ExtraBold
