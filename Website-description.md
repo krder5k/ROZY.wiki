@@ -140,3 +140,6 @@ Home page: https://www.youtube.com/watch?v=rj7xMBxd5iY Courses.Surfing: https://
 
 # Design diagram
 The Design diagram and TDB diagram are located in the Code folder
+# design details: 
+color palette: #A3586D #5C4A7 #F3B05A #F4F4F4
+Fonts: Page content-Spectral Medium; Titles-Spectral Semibold; Main menu: Spectral ExtraBold
