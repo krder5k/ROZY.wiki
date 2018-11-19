@@ -1,0 +1,1 @@
+The hotel we call home is located in amazing el Cotillo, one of the most beautiful beaches in Las Palmas. Situated along the western coast, a world-renowned surfing destination. It offers easy and fast access to many of the areas best surfing beaches. This amazing location allows us to enjoy the surf on some of the most protected, untouched, and undeveloped beaches in Las Palmas.
