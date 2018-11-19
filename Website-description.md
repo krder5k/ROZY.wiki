@@ -164,7 +164,7 @@ Home page: https://www.youtube.com/watch?v=rj7xMBxd5iY Courses.Surfing: https://
 
 # Design diagram
 The Design diagram and TDB diagram are located in the Code folder
-![](https://github.com/krder5k/ROZY/blob/master/tdb%20%2B%20desigm%20diagrams.pdf)
+[[https://github.com/krder5k/ROZY/blob/master/tdb%20%2B%20desigm%20diagrams.pdf]]
 # design details: 
 color palette: #A3586D #5C4A7 #F3B05A #F4F4F4
 
