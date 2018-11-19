@@ -1,4 +1,4 @@
-# purpose:
+
 The website is designed to attract new customers and guests. Visitors to the website will be able to familiarize themselves with the services provided and to design and plan the trip on their own.
 # meta description:
  Catch some waves in the summer of 2019. Traveling and surfing have always gone hand in hand. Our Summer Camp is open to locals & visitors interested in surfing. Get into the outdoor lifestyle! ROZY Surf Camp are an ideal way to learn and ride the waves, make new friends, build confidence and have a great time!
@@ -52,7 +52,7 @@ Multimedia includes:
 1. Home page
 
 provides basic information about the company and its services. Represents the schedule information and prices. Contains:
-* Text block, that is provided in the Code folder.
+* Text block
 * Image, that is provided in the Code folder.
 * Video, that is provided further (Video requirements).
 
@@ -60,35 +60,35 @@ provides basic information about the company and its services. Represents the sc
 
 Represents the information about the company history and basic values. 
 Contains:
-* Text block, that is provided in the Code folder.
+* Text block
 * Image, that is provided in the Code folder.
 
 3. About us.Team
 
 Represents the information about our employees, stuffs and their qualification. 
 Contains:
-* Text block, that is provided in the Code folder.
+* Text block
 * Image, that is provided in the Code folder.
 
 4. About us.Location
 
 Represents the information about the camp location 
 Contains:
-* Text block, that is provided in the Code folder.
+* Text block
 * Image, that is provided in the Code folder.
 
 5. Accommodation
 
 Living conditions information 
 Contains:
-* Text block, that is provided in the Code folder.
+* Text block
 * Image, that is provided in the Code folder.
 
 6. About us.Reviews
  
 Feedbacks from our guests
 Contains:
-* Text block, that is provided in the Code folder.
+* Text block
 * Image, that is provided in the Code folder.
 
 7. Book now
@@ -102,14 +102,14 @@ Contains:
 
 Allows the user to contact with the company easily. Provides the information about an email address, phone number and working hours. 
 Contains:
-* Text block, that is provided in the Code folder.
+* Text block
 * Image, that is provided in the Code folder.
 
 9. Courses.Surfing
 
 information about surfing courses, studying levels and leaning conditions 
 Contains:
-* Text block, that is provided in the Code folder.
+* Text block
 * Image, that is provided in the Code folder.
 * Video, that is provided further (Video requirements).
 
@@ -117,7 +117,7 @@ Contains:
 
 information about surfing courses, studying levels and leaning conditions 
 Contains:
-* Text block, that is provided in the Code folder.
+* Text block
 * Image, that is provided in the Code folder.
 * Video, that is provided further (Video requirements).
 
@@ -125,7 +125,7 @@ Contains:
 
 information about rental services and prices 
 Contains:
-* Text block, that is provided in the Code folder.
+* Text block
 * Image, that is provided in the Code folder.
 # Look and feel requirements
 The web-site must be:
