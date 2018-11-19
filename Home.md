@@ -76,7 +76,7 @@ Contains:
 ### Look and feel requirements
 ### XML data file requirement
 ### SVG requirement
-![](file:///Users/darazamatina/Desktop/logo.svg)
+![](ROZY/logo.svg)
 The SVG logo file is located in the Code folder
 
 ### Video requirement
