@@ -1,0 +1,3 @@
+We have a lot of experience in surfing and we will be happy to share it. We will find the best camp program for you whether you are a beginner or an already experienced surfer, whether you are alone or with a company or family. 
+
+Slogan: Surfing for us is not just a hobby, it is our life. We are dedicated to the ocean and the waves. We are happy to share with you such a miracle as surfing and do one more person happier.
