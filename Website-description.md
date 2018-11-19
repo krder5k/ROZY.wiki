@@ -1,4 +1,4 @@
-[design](https://github.com/krder5k/ROZY/blob/master/tdb%20%2B%20desigm%20diagrams.pdf)
+
 The website is designed to attract new customers and guests. Visitors to the website will be able to familiarize themselves with the services provided and to design and plan the trip on their own.
 # meta description:
  Catch some waves in the summer of 2019. Traveling and surfing have always gone hand in hand. Our Summer Camp is open to locals & visitors interested in surfing. Get into the outdoor lifestyle! ROZY Surf Camp are an ideal way to learn and ride the waves, make new friends, build confidence and have a great time!
@@ -157,8 +157,10 @@ It is necessary to follow the optimal length of the lines.
 The size of the string should be less than hundred characters. Otherwise it can negatively affect the readability.
 
 # SVG requirement
- The SVG logo file is located in the Code folder
-[logo](https://github.com/krder5k/ROZY/blob/master/images/logo.svg)
+ The SVG [logo](https://github.com/krder5k/ROZY/blob/master/images/logo.svg) file is located in the Code folder
+
+
+
 # Video requirement
 Home page: https://www.youtube.com/watch?v=rj7xMBxd5iY Courses.Surfing: https://www.youtube.com/watch?v=7yVP8AQuOlg&pbjreload=10 Courses.Windsurfing: https://www.youtube.com/watch?v=8bYtDBZkrpM
 
