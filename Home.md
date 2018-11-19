@@ -35,7 +35,7 @@ Structure of business: partnership.
 6. Book now(landmark)
 7. Contacts(landmark)
 ## Purpose and content of web pages
-Purposes:
+
 1). Establish new contacts on the market.
 
 The Internet simplifies the process of business communication. A website allows to avoid the standard procedures of familiarization with the activities of the company in its territory.
