@@ -158,7 +158,7 @@ The size of the string should be less than hundred characters. Otherwise it can 
 
 # SVG requirement
  The SVG logo file is located in the Code folder
-
+[logo](https://github.com/krder5k/ROZY/blob/master/images/logo.svg)
 # Video requirement
 Home page: https://www.youtube.com/watch?v=rj7xMBxd5iY Courses.Surfing: https://www.youtube.com/watch?v=7yVP8AQuOlg&pbjreload=10 Courses.Windsurfing: https://www.youtube.com/watch?v=8bYtDBZkrpM
 
