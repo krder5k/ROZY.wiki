@@ -141,6 +141,10 @@ The web-site must be:
 * Cool
 
 # XML data file requirement
+
+XML file located in the Home page
+
+
 All links in the text should be highlighted.
 It is possible to use an application of different colors, italics or bold.
 
