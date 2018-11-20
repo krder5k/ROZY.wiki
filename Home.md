@@ -24,6 +24,10 @@ Rozy Surf Camp’s mission is to cultivate a love and respect for the ocean by b
 
 ## 2019 Summer Break Dates:
 
+
+Should be created as XML file
+
+
 June 10 - June 14
 
 June 17 - June 21
@@ -48,7 +52,11 @@ August 19 - August 23
 
 August 26 - August 30
 
-Prices
+## Prices
+
+Should be created as XML file
+
+
 
 FULL session: WEEK pass
 
